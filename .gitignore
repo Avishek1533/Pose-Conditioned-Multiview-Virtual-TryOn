@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Checkpoints and model weights (large files)
+*.pth
+*.pt
+*.ckpt
+checkpoints/
+*.weights
+
+# Datasets (large files)
+datasets/
+*.zip
+*.tar
+*.tar.gz
+
+# Downloads
+_downloads/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Results (optional - uncomment if you want to exclude)
+# results/
